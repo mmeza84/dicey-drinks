@@ -7,6 +7,7 @@ function App() {
     <div className="app">
       <Header />
       <div className="app-content">
+        <span>This is the change</span>
         <RouterView />
       </div>
     </div>
